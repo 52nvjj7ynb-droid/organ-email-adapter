@@ -1,0 +1,10 @@
+{
+  "_README": "Typed ports manifest for the email-adapter organ — the Lego stud (see CONNECTORS.md in the orchestrator). `name` is the literal wiring address: the key decide() reads under `state` (inputs) / writes under `output` (outputs). `type` is a name from the shared vocabulary `types.json`. Two ports connect iff their `type` matches. This is an IO organ: the email IO seam. decide() is PURE — it validates + builds + transport-selects the message and emits a SendResult; the actual network send is done by an injected adapter EDGE (context['send_adapter'] — see adapters.py), NOT a data port. This organ PROPOSES two new domain types: `EmailOut` (input) and `SendResult` (output).",
+  "organ": "organ-email-adapter",
+  "inputs": [
+    {"name": "email", "type": "EmailOut", "required": true}
+  ],
+  "outputs": [
+    {"name": "sent", "type": "SendResult"}
+  ]
+}

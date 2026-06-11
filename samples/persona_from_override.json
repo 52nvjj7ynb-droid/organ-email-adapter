@@ -1,0 +1,17 @@
+{
+  "state": {
+    "email": {
+      "to": "prospect@acme.example",
+      "subject": "Following up on your discovery interview",
+      "html": "<p>Hi — just checking in after our chat. Tim.</p>",
+      "from_name": "Tim",
+      "transport": "gmail_api"
+    }
+  },
+  "context": {
+    "defaults": {
+      "auth_email_from": "jules@dataflowadvisory.com",
+      "brand_name": "DataFlow Advisory"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "state": {
+    "email": {
+      "subject": "This email has no recipient",
+      "html": "<p>Nowhere to go.</p>"
+    }
+  }
+}

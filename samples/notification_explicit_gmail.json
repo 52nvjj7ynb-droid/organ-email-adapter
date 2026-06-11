@@ -1,0 +1,16 @@
+{
+  "state": {
+    "email": {
+      "to": "ops@example.com",
+      "subject": "[Action needed] A new approval is waiting",
+      "html": "<p>An outbound draft is pending your approval at /admin/drafts.</p>",
+      "transport": "gmail_api"
+    }
+  },
+  "context": {
+    "defaults": {
+      "connected_email": "jules@dataflowadvisory.com",
+      "auth_email_from_name": "DataFlow Advisory"
+    }
+  }
+}

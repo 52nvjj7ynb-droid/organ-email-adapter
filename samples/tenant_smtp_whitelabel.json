@@ -1,0 +1,17 @@
+{
+  "state": {
+    "email": {
+      "to": "client@holbeck.example",
+      "subject": "Welcome to Holbeck Logistics Discovery",
+      "html": "<p>Your discovery workspace is ready.</p>",
+      "smtp_config": {
+        "host": "smtp.holbeck.example",
+        "port": 587,
+        "username": "discovery@holbeck.example",
+        "password": "REDACTED",
+        "from_email": "discovery@holbeck.example",
+        "from_name": "Holbeck Logistics"
+      }
+    }
+  }
+}

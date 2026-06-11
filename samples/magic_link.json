@@ -1,0 +1,16 @@
+{
+  "state": {
+    "email": {
+      "to": "alice@example.com",
+      "subject": "Your DataFlow Advisory sign-in link",
+      "html": "<p>Click <a href=\"https://app.dataflowadvisory.com/auth/magic/abc123\">here</a> to sign in. This link expires in 15 minutes.</p>",
+      "text": "Sign in: https://app.dataflowadvisory.com/auth/magic/abc123 (expires in 15 minutes)"
+    }
+  },
+  "context": {
+    "defaults": {
+      "auth_email_from": "jules@dataflowadvisory.com",
+      "brand_name": "DataFlow Advisory"
+    }
+  }
+}
